@@ -1,0 +1,42 @@
+name: Publicar versión
+# Se lanza cuando llegan una APK firmada y entrada/publicar.json. Crea el lanzamiento vX.Y.Z,
+# reescribe latest.json (lo que lee la app para avisar de novedades) y vacía entrada/.
+on:
+  push:
+    branches: [main]
+    paths: ['entrada/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: publicar
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Comprobar y publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          [ -f entrada/publicar.json ] || { echo "Nada que publicar"; exit 0; }
+          VER=$(jq -r .versionName entrada/publicar.json)
+          CODE=$(jq -r .versionCode entrada/publicar.json)
+          SHA=$(jq -r .apkSha256 entrada/publicar.json)
+          FILE="LaMesaCamilla-v$VER.apk"
+          APK="entrada/$FILE"
+          [ -f "$APK" ] || { echo "Falta $APK"; exit 1; }
+          echo "$SHA  $APK" | sha256sum -c -
+          PREV=$( [ -f latest.json ] && jq -r .versionCode latest.json || echo 0 )
+          [ "$CODE" -gt "$PREV" ] || { echo "La versión $VER ($CODE) no supera la publicada ($PREV)"; exit 1; }
+          jq -r .notes entrada/publicar.json > /tmp/notas.txt
+          printf '\n\nSHA-256: %s\n' "$SHA" >> /tmp/notas.txt
+          gh release create "v$VER" "$APK" --title "La Mesa Camilla $VER" --notes-file /tmp/notas.txt --latest
+          jq --arg url "https://github.com/$GITHUB_REPOSITORY/releases/download/v$VER/$FILE" \
+             --argjson size "$(stat -c %s "$APK")" \
+             '{schemaVersion:1, packageName:"app.mesacamilla.tv", versionName, versionCode, apkUrl:$url, apkSha256, apkSize:$size, notes}' \
+             entrada/publicar.json > latest.json
+          git rm -rq entrada
+          git add latest.json
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "La Mesa Camilla $VER publicada"
+          git push
