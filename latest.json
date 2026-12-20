@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "app.mesacamilla.tv",
-  "versionName": "1.18.3",
-  "versionCode": 11803,
-  "apkUrl": "https://github.com/JavierRB35/mesa-camilla-updates/releases/download/v1.18.3/LaMesaCamilla-v1.18.3.apk",
-  "apkSha256": "3d8807ef5f14e8c9c97c9e2cff0ef793ce3a3579f147e54cd7ec6c684adfa544",
-  "apkSize": 2332983,
-  "notes": "En Sopa de letras verás lo que marcas al arrastrar o tocar los extremos. En los mandos con flechas puedes deslizar para elegir y tocar el botón central para confirmar. Cuatro en raya permite tocar la columna directamente y la tele mantiene la pantalla encendida durante la partida.\r"
+  "versionName": "1.19.0",
+  "versionCode": 11900,
+  "apkUrl": "https://github.com/JavierRB35/mesa-camilla-updates/releases/download/v1.19.0/LaMesaCamilla-v1.19.0.apk",
+  "apkSha256": "4ceeebf23100cb7b471812b9fa7314e475a69f91f8597307528195afe783b398",
+  "apkSize": 2344851,
+  "notes": "Estrenamos Todos a una con Palabras partidas, El mercadillo y Las siete diferencias. En Sopa de letras ya puedes jugar campeonatos de tres o cinco rondas, buscar la palabra de oro y probar dos temas nuevos, España y El mar."
 }
