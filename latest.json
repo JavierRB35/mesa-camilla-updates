@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "app.mesacamilla.tv",
-  "versionName": "1.19.0",
-  "versionCode": 11900,
-  "apkUrl": "https://github.com/JavierRB35/mesa-camilla-updates/releases/download/v1.19.0/LaMesaCamilla-v1.19.0.apk",
-  "apkSha256": "4ceeebf23100cb7b471812b9fa7314e475a69f91f8597307528195afe783b398",
-  "apkSize": 2344851,
-  "notes": "Estrenamos Todos a una con Palabras partidas, El mercadillo y Las siete diferencias. En Sopa de letras ya puedes jugar campeonatos de tres o cinco rondas, buscar la palabra de oro y probar dos temas nuevos, España y El mar."
+  "versionName": "1.20.0",
+  "versionCode": 12000,
+  "apkUrl": "https://github.com/JavierRB35/mesa-camilla-updates/releases/download/v1.20.0/LaMesaCamilla-v1.20.0.apk",
+  "apkSha256": "b0365735139a7c27d9957ef66350cda8f2b2fa9333f269de668f7ce37989b0db",
+  "apkSize": 2350135,
+  "notes": "El mercadillo y Las siete diferencias estrenan la plaza, la cocina de pueblo y los ultramarinos. Amplía los dibujos en el móvil o juega a Palabras partidas con toda la mesa."
 }
