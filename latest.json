@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "app.mesacamilla.tv",
-  "versionName": "1.35.0",
-  "versionCode": 13500,
-  "apkUrl": "https://github.com/JavierRB35/mesa-camilla-updates/releases/download/v1.35.0/LaMesaCamilla-v1.35.0.apk",
-  "apkSha256": "078b4f862e0d70ed2698b488d15f22e08fe85b2b822eba992d5e8efe885466ba",
-  "apkSize": 2452208,
-  "notes": "La tele ahora relata la partida cuando jugáis con móviles: dice quién ha jugado, qué ha hecho y a quién le toca, por su nombre, para que no haga falta levantar la vista del móvil. Lo hace con el repertorio nuevo de 304 frases, con gracia de vez en cuando y sin repetirse. Nunca cuenta lo que está tapado: ni cartas, ni la palabra del Ahorcado, ni los dados del Mentiroso. En Ajustes, «Voz» tiene ahora tres valores: «Relata con móviles», «Solo lo importante» y «Callada». Con el mando, la voz sigue como antes. Si la tele pide permiso para instalar una actualización, ahora explica qué hay que activar (en algunas teles La Mesa Camilla sale dos veces) y, al volver, la instalación sigue sola."
+  "versionName": "1.36.1",
+  "versionCode": 13601,
+  "apkUrl": "https://github.com/JavierRB35/mesa-camilla-updates/releases/download/v1.36.1/LaMesaCamilla-v1.36.1.apk",
+  "apkSha256": "171670449d0d8c465597608e7200fb8444878e9c77a753143364aed2bfe67a6d",
+  "apkSize": 4619122,
+  "notes": "Dos juegos nuevos. Pensión completa: compra pueblos de España, levanta hoteles y cobra la noche. De 2 a 6 jugadores, con subastas en secreto, tratos, temporada alta y sucesos para todos. Nadie queda eliminado y arriba se ve siempre quién va ganando. La tarta del saber: 1.343 preguntas de seis temas. Todos contestan a la vez en su móvil y gana quien junta más porciones. Los peques pueden jugar con dos respuestas en vez de cuatro."
 }
