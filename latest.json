@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "app.mesacamilla.tv",
-  "versionName": "1.20.0",
-  "versionCode": 12000,
-  "apkUrl": "https://github.com/JavierRB35/mesa-camilla-updates/releases/download/v1.20.0/LaMesaCamilla-v1.20.0.apk",
-  "apkSha256": "b0365735139a7c27d9957ef66350cda8f2b2fa9333f269de668f7ce37989b0db",
-  "apkSize": 2350135,
-  "notes": "El mercadillo y Las siete diferencias estrenan la plaza, la cocina de pueblo y los ultramarinos. Amplía los dibujos en el móvil o juega a Palabras partidas con toda la mesa."
+  "versionName": "1.35.0",
+  "versionCode": 13500,
+  "apkUrl": "https://github.com/JavierRB35/mesa-camilla-updates/releases/download/v1.35.0/LaMesaCamilla-v1.35.0.apk",
+  "apkSha256": "078b4f862e0d70ed2698b488d15f22e08fe85b2b822eba992d5e8efe885466ba",
+  "apkSize": 2452208,
+  "notes": "La tele ahora relata la partida cuando jugáis con móviles: dice quién ha jugado, qué ha hecho y a quién le toca, por su nombre, para que no haga falta levantar la vista del móvil. Lo hace con el repertorio nuevo de 304 frases, con gracia de vez en cuando y sin repetirse. Nunca cuenta lo que está tapado: ni cartas, ni la palabra del Ahorcado, ni los dados del Mentiroso. En Ajustes, «Voz» tiene ahora tres valores: «Relata con móviles», «Solo lo importante» y «Callada». Con el mando, la voz sigue como antes. Si la tele pide permiso para instalar una actualización, ahora explica qué hay que activar (en algunas teles La Mesa Camilla sale dos veces) y, al volver, la instalación sigue sola."
 }
