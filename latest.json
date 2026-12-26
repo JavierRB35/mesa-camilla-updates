@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "app.mesacamilla.tv",
-  "versionName": "1.36.1",
-  "versionCode": 13601,
-  "apkUrl": "https://github.com/JavierRB35/mesa-camilla-updates/releases/download/v1.36.1/LaMesaCamilla-v1.36.1.apk",
-  "apkSha256": "171670449d0d8c465597608e7200fb8444878e9c77a753143364aed2bfe67a6d",
-  "apkSize": 4619122,
-  "notes": "Dos juegos nuevos. Pensión completa: compra pueblos de España, levanta hoteles y cobra la noche. De 2 a 6 jugadores, con subastas en secreto, tratos, temporada alta y sucesos para todos. Nadie queda eliminado y arriba se ve siempre quién va ganando. La tarta del saber: 1.343 preguntas de seis temas. Todos contestan a la vez en su móvil y gana quien junta más porciones. Los peques pueden jugar con dos respuestas en vez de cuatro."
+  "versionName": "1.38.2",
+  "versionCode": 13802,
+  "apkUrl": "https://github.com/JavierRB35/mesa-camilla-updates/releases/download/v1.38.2/LaMesaCamilla-v1.38.2.apk",
+  "apkSha256": "2243d4bddca9a699663a31b15c9597ae8c241a7d5a4b687e04cecc22d8007bea",
+  "apkSize": 6915544,
+  "notes": "Pensión completa crece. Partida larga: desde la ronda 13 las noches suben y quien no puede pagar se arruina, hasta que quede uno. Quien cae no se aburre: sale en el coche del inspector, visita hoteles y decide si suben, bajan o se cierran. Y para reírse, en la corta y en la larga: siestas con broma, retos en la mesa con votación, postales nuevas, libro de reclamaciones, atascos, gaviotas y premios de broma al final. Y más: cinco rutas que suben el precio de las noches, uno o dos dados a elegir, dos obras por turno y salida igualada. Mapa nevado en invierno, precio de hoy en cada pueblo, dados grandes sobre el mapa, acercamientos con fuegos artificiales, «El Eco del Hostelero», recuento final y la foto de cada hotel en el móvil."
 }
