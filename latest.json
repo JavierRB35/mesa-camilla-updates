@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "app.mesacamilla.tv",
-  "versionName": "1.47.1",
-  "versionCode": 14701,
-  "apkUrl": "https://github.com/JavierRB35/mesa-camilla-updates/releases/download/v1.47.1/LaMesaCamilla-v1.47.1.apk",
-  "apkSha256": "27156bfcb2439ac2be40ae2182a90c31b120839ee89d9172c30737afd6ee18d5",
-  "apkSize": 7060444,
-  "notes": "Nuevo juego: «A ciegas». Cada uno dibuja en su móvil sin ver lo que traza, y la tele lo enseña todo al final para adivinar y reír. Elegid modalidad: a ciegas, el lápiz loco o las dos. En la tele, el trazo avanza suave y los toques sueltos también se ven. Pensión completa se vuelve despiadada: subasta tus pueblos cuando quieras, contrata becarios a mitad de precio, declara a Hacienda lo que te parezca y ofrécele un sobre al inspector. Hay pueblos de lujo, entradas que cobran a quien pasa, modas, mantenimiento y corrupción inmobiliaria: soplos secretos, cuñados y aeropuertos sin aviones. Las estaciones cambian cada pocos minutos, con tiempo raro y un inspector que no perdona. La primera ronda trae un tutorial que explica cada casilla, a cada uno cuando le pasa (con «Ya lo sé» no te lo vuelve a contar), y las noches salen más caras. Si no te llega, pide un préstamo al banco o a otro jugador, a plazos y con un pueblo de aval. El mapa se acerca a cada casilla donde cae un coche. Y todo, en pesetas."
+  "versionName": "1.51.2",
+  "versionCode": 15102,
+  "apkUrl": "https://github.com/JavierRB35/mesa-camilla-updates/releases/download/v1.51.2/LaMesaCamilla-v1.51.2.apk",
+  "apkSha256": "fc4fe7c3a0b48f1e0010d0e058cd6ab41986aac7b23dea8425f0235fe84777d4",
+  "apkSize": 12754472,
+  "notes": "Una aventura y cuatro juegos nuevos. «El robo de los 52 domingos»: una historia de misterio en ocho capítulos, para uno o para toda la familia. Hay enigmas, cajas de escape, un vuelo, un autobús por el desierto y una carrera. Se guarda sola, y si os atascáis hay pistas y «Enséñanoslo». Con móviles, cada uno tiene una parte de los datos y hay que contárselos. «Última llamada»: de dos a seis personas llevan un aeropuerto entre todos. A cada uno le sale en el móvil un aviso, pero el botón lo tiene otro, así que hay que decirlo a voces. Se gana o se pierde juntos. Y tres en el grupo «Al volante», con el móvil de mando, inclinándolo o con el dedo, para hasta ocho. «España sin frenos»: en autobús por doce rutas de verdad. Gana quien lleva más pasajeros contentos, mientras los que miran ponen vacas, obras y atascos. «La carrera de cacharros»: todos a la vez, a empujones, con botijos, paellas y trampas. «El mundo sin paracaídas»: en avión por doce ciudades, con gansos, niebla, una cabra a bordo y cuatro jubilados que secuestran el avión para ir a Benidorm."
 }
